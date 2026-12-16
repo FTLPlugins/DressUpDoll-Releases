@@ -106,6 +106,21 @@ Type `/doll` to open the main window.
 
 Questions, bug reports and ideas: join the [DressUp Doll Discord](https://discord.gg/aJN9F8xyy).
 
+## What private/Lovense data is held on the server?
+
+*The server does not keep any lists of mods or character data, it's all live request based.*
+
+- **Database** (until the account is deleted): Doll UID, character name, home world, and a hash of your ContentID (CharacterID for XIV), never the ContentID itself, plus a hash of your Doll key. It also holds optional Lodestone verification, your pairs, on/off permissions and blocks. Obedience links are stored with the secret encrypted.
+- **Per-user live state**: your zone and your partners' zones, which are never shared, so partners only see "same zone". XIV shows you more than this does.
+- **Mod files**: a mod is only uploaded after your partner accepts it. It waits on the server until they download it, is deleted as soon as they do, and anything left over is deleted after 24 hours. There is ***no*** ability to give others the ability to transfer files without confirmation and there never will be, please don't ask.
+- **Lovense** has multiple integrations to help those who have router issues, and is meant to use the latest connectivity from Lovense without Intiface.
+  - **Cloud** option commands go through the server (and Lovense's own cloud), however we hold no data. Your toy list is kept on your own PC, not on the server, so you only scan the QR code again if you unlink or switch accounts.
+  - **Game Mode**: all data is sent locally through your computer only to your phone app and never touches or connects to the server.
+- **Community chat**: keeps the last 500 messages and wipes the rest. Only Verified users will see and have access to community chat.
+- **Verification**: highly recommended so that another person who shares your name on another world can't technically impersonate you. Without Lodestone verification the plugin matches you by ContentID and character name as multiple layers, but someone else ***can*** technically use another mod to impersonate you if they have both pieces of information. Verification stops this.
+
+*XIVAuth will be considered, but that requires the code open and I am not certain I want it there just yet. Your security is my top priority.*
+
 ## About AI
 
 Development AI was used in the production of this plugin. FTLabs supports the use of Development AI as a tool to accomplish logical development as well as General Daily use of AI as an assistant. This plugin was developed to bridge many gaps in fun and play between synced partners, and that's exactly what we did.
