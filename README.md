@@ -2,6 +2,12 @@
 
 # DressUp Doll
 
+**Dalamud repo link** (paste into `/xlsettings` > Experimental > Custom Plugin Repositories, full steps in [Install](#install)):
+
+```
+https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
+```
+
 **Pair with a Partner, Dress each other up, Take Control and become their Doll.**
 
 🎮 **Take control of your synced partner:** design outfits from their own Penumbra mods and Glamourer designs or make your own. Control their Emotes and get them into the pose you desire, adjust their Heels setting and lock them in place if you wish.
