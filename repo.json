@@ -19,12 +19,12 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/FTLPlugins/DressUpDoll-Releases",
     "IconUrl": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/icon.png",
-    "TestingAssemblyVersion": "0.5.1.73",
+    "TestingAssemblyVersion": "0.5.1.74",
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/stable/DressUpDoll.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/testing/DressUpDoll.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/stable/DressUpDoll.zip",
-    "LastUpdate": 1797731669,
+    "LastUpdate": 1797732403,
     "DownloadCount": 0
   }
 ]
