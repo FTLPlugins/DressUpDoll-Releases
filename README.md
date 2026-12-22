@@ -68,9 +68,11 @@ Everything starts off. Nothing happens to you that you didn't allow. And no matt
 
 ## What you can do
 
+<sub>Most pictures here are drawn previews of the plugin's pages, with made-up names.</sub>
+
 **Dress them in their own stuff.** The outfit designer reads your partner's Glamourer designs and Penumbra mods, so you build looks from what they actually own. Pick a top from one mod, shoes from another, set a heel height, and send it. They can accept it, or let it go on right away. You can lock it for an hour, or until you say so.
 
-<p align="center"><img src="screenshots/outfits.png" alt="Outfit designer with the slot picker open" width="480"></p>
+<p align="center"><img src="screenshots/outfits.png" alt="Outfit designer: gear and dyes slot by slot" width="480"></p>
 
 **Ask to be dressed.** Right-click your partner in game and choose *Request to be Dressed*. Add a note like "something for the Gold Saucer tonight" and they get a popup to design for you.
 
@@ -82,9 +84,9 @@ Everything starts off. Nothing happens to you that you didn't allow. And no matt
 
 <p align="center"><img src="screenshots/picker.png" alt="Moodle icon picker with search and a big preview on hover" width="480"></p>
 
-**Body Control.** Make them `/sit` and stay there. Hold a `/cpose`. Pick a pose from the pose board, or move a single bone with the pose gizmo if they use LivePose. If they use Simple Heels, you can set their heel offsets per emote so they don't float on a chair.
+**Doll Control.** Make them `/sit` and stay there. Hold a `/cpose`. Pick a pose from the pose board, or move a single bone with the pose gizmo if they use LivePose. If they use Simple Heels, you can set their heel offsets per emote so they don't float on a chair.
 
-<p align="center"><img src="screenshots/body.png" alt="Body Control: emotes, cpose, Simple Heels and DollPose" width="480"></p>
+<p align="center"><img src="screenshots/body.png" alt="Doll Control: emotes, cpose, Simple Heels and DollPose" width="480"></p>
 
 **Triggered reactions.** Set up little rules for them. When someone says "good doll" in party chat, they curtsy. When you `/pet` them, they get a Moodle. You pick the cue, the response and who it listens to, and there are cooldowns so nothing spams chat.
 
