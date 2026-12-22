@@ -112,7 +112,7 @@ Everything starts off. Nothing happens to you that you didn't allow. And no matt
    https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
    ```
 
-3. Open the plugin installer (`/xlplugins`), search for **DressUpDoll** (its name in the installer for now) and install it.
+3. Open the plugin installer (`/xlplugins`), search for **DollHouse** and install it.
 
 Type `/doll` to open the main window.
 
