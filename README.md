@@ -1,6 +1,6 @@
-![DressUp Doll](cover.png)
+![DollHouse](cover.png)
 
-# DressUp Doll
+# DollHouse
 
 **Dalamud repo link** (paste into `/xlsettings` > Experimental > Custom Plugin Repositories, full steps in [Install](#install)):
 
@@ -8,36 +8,55 @@
 https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
 ```
 
-**Pair with a Partner, Dress each other up, Take Control and become their Doll.**
+**DollHouse is your central place to dress up yourself and your synced partners, with a Play Room full of games to enjoy together.**
 
-🎮 **Take control of your synced partner:** design outfits from their own Penumbra mods and Glamourer designs or make your own. Control their Emotes and get them into the pose you desire, adjust their Heels setting and lock them in place if you wish.
+👗 **Dress up yourself:** pick Me and build your look in one window. Mix gear, dyes, Glamourer designs and Penumbra mods, set your Moodles, title, emotes and poses, then save the outfit for later. Your outfit history lets you wear an older look again.
 
-🤺 **Remote Live Pose Access:** The DollPose system is a remote LivePose translation system to allow you to control your partner's LivePose from your side. This includes sending full `.pose` or `.livepose` files to position your partner. Up to 4 synced partners for group posing.
+🎮 **Dress up your synced partners:** Pair with a Partner, Dress each other up, Take Control and become their Doll. Design outfits from their own Penumbra mods and Glamourer designs or make your own, with a live preview while you work. Control their Emotes and get them into the pose you desire, adjust their Heels setting and lock them in place if you wish. Want a new look yourself? Send a Request to be Dressed.
 
-🔃 **Reaction Triggers:** Create Triggers based on chat, emotes, and the Color Game where you can link triggers to the different colors.
+💇 **Full looks, not just gear (New):** outfits can now include hairstyle, hair color, highlights, eye color, lipstick and height, and can show or hide the hat and weapon. Partners can't change your body appearance until you turn it on.
+
+🎨 **Advanced Dyes (New):** recolor the materials on each piece of equipment with any color you like. The regular dye lists now show their colors and have a search.
+
+🧵 **Mods for Outfit:** see which mods your partner has enabled and their priority. If another mod hides yours, one click puts yours on top, only for that outfit.
+
+🤺 **Remote Live Pose Access:** The DollPose system is a remote LivePose translation system to allow you to control your partner's LivePose from your side. Freeze both animations while you pose, and right-click a dot to mirror or copy it to the other side. This includes sending full `.pose` or `.livepose` files to position your partner. Up to 4 synced partners for group posing.
+
+🔃 **Reaction Triggers:** Create Triggers based on chat, emotes (at you or near you), and the Color Game where you can link triggers to the different colors.
 
 🧩 **Integrated with other Popular Plugins:** Share granular access to your own or let them create them for you.
-- Moodles
-- Honorific
+- Moodles (Easy to Use Formatting UI with a Symbols picker, Use for your own as well)
+- Honorific (Easy to Use Formatting UI with a Symbols picker, Use for your own as well)
 - Character Select+
 - Customize+
 
-🎲 **Games & Fun:** Color Heart Game, Dice Duel, Simon Says and Hide and Seek games to play with your synced partners, plus a fun way to do your Daily Roulettes: DungeonRun, where Damage and Chests take their toll on your armor or offer a bit of relief.
+🗃 **Transfer Mods Directly:** pick a PMP or one of your installed Penumbra mods. Once they accept, it installs into their Penumbra already set up with your settings.
 
-🗃️ **Transfer Mods Directly:** pick a PMP or one of your installed Penumbra mods. Once they accept, it installs into their Penumbra already set up with your settings.
+### 🎲 The Play Room
 
-🔏 **Safety first:** every permission starts **Off** for a new partner, plus a Safety switch, an inactivity lock, and release and stop commands. Your synced partners have to grant access to you, from each module clear down to the folders you can access and even the Mod, Moodle or Honorific itself. Each module also comes with a number of permission settings.
+Games to play with your synced partners. Set the rules and penalties before you start.
+- **Dice Duel:** has its own window. The lower roll takes a penalty, and the winner can pick it.
+- **Simon Says:** do the emote in time, but only if Simon said so.
+- **Hide and Seek:** follow the hot and cold bar to find your partner. Up to 7 can seek at once.
+- **Color Heart Game:** fill up hearts from the colors people say in chat and the `/dote`s you get. Play it together or on your own.
+- **DungeonRun:** a fun way to do your Daily Roulettes, where Damage and Chests take their toll on your armor or offer a bit of relief.
+
+### Safety and help
+
+🔏 **Safety first:** every permission starts **Off** for a new partner, plus a Safety switch, an inactivity lock, and release and stop commands. Your synced partners have to grant access to you, from each module clear down to the folders you can access and even the Mod, Moodle or Honorific itself. Each Module also comes with a number of permission settings, and you can limit partners to the same zone.
+
+📖 **Easy to get into:** a built-in Guide (the ? button) with step by step instructions, a small bar to fold the window into, and a Community chat for verified players.
 
 ### Adult Features (18+, optional, disabled by default)
 
-💗 **Lovense:** connect your toys and let a trusted partner control them, or link them to your fights with VibeRun and combat triggers. Using both the new Game Mode and Cloud connect options, it keeps a reliable connection. Use the Desktop App or Mobile Apps. Intiface isn't needed.
+💓 **Lovense:** connect your toys and let a trusted partner control them, or link them to your fights with VibeRun and combat triggers. Reaction Triggers can play a toy pattern too. Using both the new Game Mode and Cloud connect options it maintains a reliable connection. Use the Desktop App or Mobile Apps. Intiface isn't needed.
 
-⚔️ **Combat Controlled Vibes:** Pre-designed for each class or type of vibration, or create your own. Balanced for each Class Type. Receive your partner's actions as well, based on their class type, if you let them affect your toy in permissions.
+⚔ **Combat Controlled Vibes:** Pre-designed for each class or type of vibration, or create your own. Balanced for each Class Type. Receive your partner's actions as well based on their class type if you enable them to affect your toy in permissions.
 
-📋 **Obedience App:** earn Daily Points from duties and games and send them to your Obedience tasks, on your own or with a partner who approves them. (Separate ObedienceApp.com account required.)
+📋 **Obedience App:** earn Daily Points from duties and games and send them to your Obedience tasks, on your own or with a partner who approves them. (Separate ObedienceApp.com account required)
 
 **Requires:** Glamourer and Penumbra.<br>
-**Optional:** Customize+, Character Select+, Moodles, Honorific, Simple Heels.
+**Optional:** Customize+, Character Select+, Moodles, Honorific, Simple Heels, LivePose.
 
 ## What it is
 
@@ -71,7 +90,7 @@ Everything starts off. Nothing happens to you that you didn't allow. And no matt
 
 **Customize+ and Character Select+.** Let them switch your Customize+ profile, or swap you to one of your Character Select+ characters. They only see the ones you share.
 
-**Games.** Dice Duel, Simon Says, Hide and Seek, a Color game played in chat, and DungeonRun. Agree on a penalty before you start. Lose at Dice Duel and maybe you lose a glove too.
+**Play Room.** Dice Duel, Simon Says, Hide and Seek, a Color game played in chat, and DungeonRun. Agree on a penalty before you start. Lose at Dice Duel and maybe you lose a glove too.
 
 <p align="center"><img src="screenshots/games.png" alt="Dice Duel rules and penalties" width="480"></p>
 
@@ -93,11 +112,11 @@ Everything starts off. Nothing happens to you that you didn't allow. And no matt
    https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
    ```
 
-3. Open the plugin installer (`/xlplugins`), search for **DressUpDoll** and install it.
+3. Open the plugin installer (`/xlplugins`), search for **DressUpDoll** (its name in the installer for now) and install it.
 
 Type `/doll` to open the main window.
 
-**Testing builds:** to get new features early, turn on plugin testing builds in Dalamud Settings > Experimental, then right-click DressUpDoll in the plugin installer and choose **Receive plugin testing versions**.
+**Testing builds:** to get new features early, turn on plugin testing builds in Dalamud Settings > Experimental, then right-click it in the plugin installer and choose **Receive plugin testing versions**.
 
 ## Commands
 
@@ -110,7 +129,7 @@ Type `/doll` to open the main window.
 
 ## Help and community
 
-Questions, bug reports and ideas: join the [DressUp Doll Discord](https://discord.gg/aJN9F8xyy).
+Questions, bug reports and ideas: join the [DollHouse Discord](https://discord.gg/aJN9F8xyy).
 
 ## What private/Lovense data is held on the server?
 
