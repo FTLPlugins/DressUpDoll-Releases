@@ -3,7 +3,7 @@
     "Author": "FTL Plugins",
     "Name": "DressUpDoll",
     "InternalName": "DressUpDoll",
-    "AssemblyVersion": "0.5.1.94",
+    "AssemblyVersion": "0.6.0.1",
     "Description": "Pair with a partner and dress each other up.\n\u2022 Outfits: design looks for your partner from their Penumbra mods and Glamourer designs, then assign and lock them, or send them a mod (.pmp) to install in their Penumbra.\n\u2022 Moodles and Honorific titles: build them and put them on each other.\n\u2022 Emotes and poses: send emotes, hold an emote or pose lock, turn a partner's bones with the pose gizmo, use the pose board, and set triggered reactions to chat and emotes.\n\u2022 Games to play together, and an Adult (18+) Mode with Lovense toys that stays off unless you turn it on.\n\u2022 Plugin integrations: Glamourer, Penumbra, Moodles, Honorific, Customize+, Character Select+, Simple Heels and LivePose.\n\u2022 Safety: per-partner permissions (all off for new pairs), a Safety switch, an inactivity timeout lock, and release and stop commands that always work.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -19,12 +19,12 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/FTLPlugins/DressUpDoll-Releases",
     "IconUrl": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/icon.png",
-    "TestingAssemblyVersion": "0.5.1.103",
+    "TestingAssemblyVersion": "0.6.0.1",
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/stable/DressUpDoll.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/testing/DressUpDoll.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/stable/DressUpDoll.zip",
-    "LastUpdate": 1797918199,
+    "LastUpdate": 1797919006,
     "DownloadCount": 0
   }
 ]
