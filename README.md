@@ -8,19 +8,23 @@
 https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
 ```
 
-**DollHouse is your central place to dress up yourself and your synced partners, with a Play Room full of games to enjoy together.**
+🛠 Support Discord: https://discord.gg/Ufhs68gav
 
-👗 **Dress up yourself:** pick Me and build your look in one window. Mix gear, dyes, Glamourer designs and Penumbra mods, set your Moodles, title, emotes and poses, then save the outfit for later. Your outfit history lets you wear an older look again.
+**DollHouse (formerly DressUp-Doll) is your central place to dress up yourself and your synced partners, with a Play Room full of games to enjoy together.**
+
+👗 **Dress up yourself:** select yourself and build your look in one window. Mix gear, dyes, Glamourer designs and Penumbra mods, set your Moodles, title, emotes and poses, then save the outfit for later. See which mods your partner has enabled and their priority. If another mod is overriding your selected one, a single click puts yours on top, only for that outfit.
 
 🎮 **Dress up your synced partners:** Pair with a Partner, Dress each other up, Take Control and become their Doll. Design outfits from their own Penumbra mods and Glamourer designs or make your own, with a live preview while you work. Control their Emotes and get them into the pose you desire, adjust their Heels setting and lock them in place if you wish. Want a new look yourself? Send a Request to be Dressed.
 
-💇 **Full looks, not just gear (New):** outfits can now include hairstyle, hair color, highlights, eye color, lipstick and height, and can show or hide the hat and weapon. Partners can't change your body appearance until you turn it on.
+<p align="center"><img src="screenshots/outfits.png" alt="Outfit designer: gear and dyes slot by slot" width="480"></p>
 
-🎨 **Advanced Dyes (New):** recolor the materials on each piece of equipment with any color you like. The regular dye lists now show their colors and have a search.
+<sub>Most pictures on this page are drawn previews of the plugin's pages, with made-up names.</sub>
 
-🧵 **Mods for Outfit:** see which mods your partner has enabled and their priority. If another mod hides yours, one click puts yours on top, only for that outfit.
+💇 **Full looks, not just gear (New):** outfits can now include hairstyle, hair color, highlights, eye color, lipstick and height, and can show or hide the hat and weapon. Partners can't change your body appearance until you turn it on. Recolor the materials on each piece of equipment with any color you like.
 
-🤺 **Remote Live Pose Access:** The DollPose system is a remote LivePose translation system to allow you to control your partner's LivePose from your side. Freeze both animations while you pose, and right-click a dot to mirror or copy it to the other side. This includes sending full `.pose` or `.livepose` files to position your partner. Up to 4 synced partners for group posing.
+🤺 **Remote Live Pose Access:** The DollPose system is a remote LivePose translation system to allow you to control your partner's LivePose from your side. Freeze both animations while you pose, and right-click a dot to mirror or copy it to the other side. This includes sending full .pose or .livepose files to position your partner. Up to 4 synced partners for group posing.
+
+<p align="center"><img src="screenshots/body.png" alt="Doll Control: emotes, cpose, Simple Heels and DollPose" width="480"></p>
 
 🔃 **Reaction Triggers:** Create Triggers based on chat, emotes (at you or near you), and the Color Game where you can link triggers to the different colors.
 
@@ -30,24 +34,28 @@ https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
 - Character Select+
 - Customize+
 
+<p align="center"><img src="screenshots/moodles.png" alt="Writing a Moodle with colour, glow and italics, and its preview" width="480"></p>
+
+<p align="center"><img src="screenshots/picker.png" alt="Moodle icon picker with search and a big preview on hover" width="480"></p>
+
 🗃 **Transfer Mods Directly:** pick a PMP or one of your installed Penumbra mods. Once they accept, it installs into their Penumbra already set up with your settings.
 
-### 🎲 The Play Room
-
-Games to play with your synced partners. Set the rules and penalties before you start.
+🎲 **The Play Room:** Games to play with your synced partners. Set the rules and penalties before you start.
 - **Dice Duel:** has its own window. The lower roll takes a penalty, and the winner can pick it.
 - **Simon Says:** do the emote in time, but only if Simon said so.
 - **Hide and Seek:** follow the hot and cold bar to find your partner. Up to 7 can seek at once.
-- **Color Heart Game:** fill up hearts from the colors people say in chat and the `/dote`s you get. Play it together or on your own.
+- **Color Heart Game:** fill up hearts from the colors people say in chat and the /dotes you get. Play it together or on your own.
 - **DungeonRun:** a fun way to do your Daily Roulettes, where Damage and Chests take their toll on your armor or offer a bit of relief.
 
-### Safety and help
+<p align="center"><img src="screenshots/games.png" alt="Dice Duel rules and penalties" width="480"></p>
 
 🔏 **Safety first:** every permission starts **Off** for a new partner, plus a Safety switch, an inactivity lock, and release and stop commands. Your synced partners have to grant access to you, from each module clear down to the folders you can access and even the Mod, Moodle or Honorific itself. Each Module also comes with a number of permission settings, and you can limit partners to the same zone.
 
+<p align="center"><img src="screenshots/pairs.png" alt="Pairs page: what one partner is allowed to do" width="480"></p>
+
 📖 **Easy to get into:** a built-in Guide (the ? button) with step by step instructions, a small bar to fold the window into, and a Community chat for verified players.
 
-### Adult Features (18+, optional, disabled by default)
+***Adult Features (18+, optional, Disabled by default)***
 
 💓 **Lovense:** connect your toys and let a trusted partner control them, or link them to your fights with VibeRun and combat triggers. Reaction Triggers can play a toy pattern too. Using both the new Game Mode and Cloud connect options it maintains a reliable connection. Use the Desktop App or Mobile Apps. Intiface isn't needed.
 
@@ -57,46 +65,6 @@ Games to play with your synced partners. Set the rules and penalties before you 
 
 **Requires:** Glamourer and Penumbra.<br>
 **Optional:** Customize+, Character Select+, Moodles, Honorific, Simple Heels, LivePose.
-
-## What it is
-
-You pair with someone using their UID. Then you decide, one switch at a time, what they're allowed to do to you. Maybe they can pick your outfit but not lock it. Maybe they can make you sit, but only when you're in the same zone. Maybe they can change your title and nothing else. Every partner gets their own set, so your best friend and your partner can have very different keys to the dollhouse.
-
-Everything starts off. Nothing happens to you that you didn't allow. And no matter what anyone has turned on, the Safety switch, `/doll release` and `/doll stop` are yours. They always work, and your partner can't take them away.
-
-<p align="center"><img src="screenshots/pairs.png" alt="Pairs page: what one partner is allowed to do" width="480"></p>
-
-## What you can do
-
-<sub>Most pictures here are drawn previews of the plugin's pages, with made-up names.</sub>
-
-**Dress them in their own stuff.** The outfit designer reads your partner's Glamourer designs and Penumbra mods, so you build looks from what they actually own. Pick a top from one mod, shoes from another, set a heel height, and send it. They can accept it, or let it go on right away. You can lock it for an hour, or until you say so.
-
-<p align="center"><img src="screenshots/outfits.png" alt="Outfit designer: gear and dyes slot by slot" width="480"></p>
-
-**Ask to be dressed.** Right-click your partner in game and choose *Request to be Dressed*. Add a note like "something for the Gold Saucer tonight" and they get a popup to design for you.
-
-**Undo.** Your last outfits are kept in a history, so "put back what I had on an hour ago" is one click.
-
-**Moodles and titles.** Write a Moodle with colours, glow and italics, pick its icon, and put it on them. Give them a title with a glow, like *Best Dressed*, and lock it over their head.
-
-<p align="center"><img src="screenshots/moodles.png" alt="Writing a Moodle with colour, glow and italics, and its preview" width="480"></p>
-
-<p align="center"><img src="screenshots/picker.png" alt="Moodle icon picker with search and a big preview on hover" width="480"></p>
-
-**Doll Control.** Make them `/sit` and stay there. Hold a `/cpose`. Pick a pose from the pose board, or move a single bone with the pose gizmo if they use LivePose. If they use Simple Heels, you can set their heel offsets per emote so they don't float on a chair.
-
-<p align="center"><img src="screenshots/body.png" alt="Doll Control: emotes, cpose, Simple Heels and DollPose" width="480"></p>
-
-**Triggered reactions.** Set up little rules for them. When someone says "good doll" in party chat, they curtsy. When you `/pet` them, they get a Moodle. You pick the cue, the response and who it listens to, and there are cooldowns so nothing spams chat.
-
-**Customize+ and Character Select+.** Let them switch your Customize+ profile, or swap you to one of your Character Select+ characters. They only see the ones you share.
-
-**Play Room.** Dice Duel, Simon Says, Hide and Seek, a Color game played in chat, and DungeonRun. Agree on a penalty before you start. Lose at Dice Duel and maybe you lose a glove too.
-
-<p align="center"><img src="screenshots/games.png" alt="Dice Duel rules and penalties" width="480"></p>
-
-**Adult Features (18+).** Off by default and hidden until you turn it on. It adds toy support with a STOP lock that only you can lift, and a couple of extra games.
 
 ## Who can change you
 
