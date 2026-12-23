@@ -8,7 +8,7 @@
 https://raw.githubusercontent.com/FTLPlugins/DressUpDoll-Releases/main/repo.json
 ```
 
-🛠 Support Discord: https://discord.gg/Ufhs68gav
+🛠 Support Discord: https://discord.gg/4z4yqDpufM
 
 **DollHouse (formerly DressUp-Doll) is your central place to dress up yourself and your synced partners, with a Play Room full of games to enjoy together.**
 
@@ -99,7 +99,7 @@ Type `/doll` to open the main window.
 
 ## Help and community
 
-Questions, bug reports and ideas: join the [DollHouse Discord](https://discord.gg/aJN9F8xyy).
+Questions, bug reports and ideas: join the [DollHouse Discord](https://discord.gg/4z4yqDpufM).
 
 ## What private/Lovense data is held on the server?
 
